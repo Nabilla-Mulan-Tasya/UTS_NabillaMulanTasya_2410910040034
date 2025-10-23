@@ -81,7 +81,7 @@ class Login_UTS extends State<Login> {
               Align(
                 alignment: Alignment.centerLeft,
                 child: Text(
-                  "Email:",
+                  "Email",
                   style: TextStyle(fontSize: 14, fontWeight: FontWeight.w500),
                 ),
               ),
@@ -105,7 +105,7 @@ class Login_UTS extends State<Login> {
               Align(
                 alignment: Alignment.centerLeft,
                 child: Text(
-                  "Password:",
+                  "Password",
                   style: TextStyle(fontSize: 14, fontWeight: FontWeight.w500),
                 ),
               ),
