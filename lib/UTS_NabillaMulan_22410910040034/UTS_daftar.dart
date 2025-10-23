@@ -178,7 +178,7 @@ class _DaftarDiriState extends State<DaftarDiri> {
                   style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold),
                 ),
               ),
-            SizedBox(height: 5),
+              SizedBox(height: 5),
 
               TextField(
                 obscureText: !_showConfirmPassword,
@@ -206,7 +206,7 @@ class _DaftarDiriState extends State<DaftarDiri> {
                   ),
                 ),
               ),
-            SizedBox(height: 30),
+              SizedBox(height: 30),
 
               ElevatedButton(
                 onPressed: () {},
@@ -215,19 +215,16 @@ class _DaftarDiriState extends State<DaftarDiri> {
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(15),
                   ),
-                  padding: EdgeInsets.symmetric(
-                    vertical: 15,
-                    horizontal: 120,
-                  ),
+                  padding: EdgeInsets.symmetric(vertical: 15, horizontal: 120),
                   elevation: 8,
-                  shadowColor: Colors.purpleAccent.(0.4),
+                  shadowColor: const Color.fromARGB(255, 75, 74, 74),
                 ),
                 child: Text(
                   "Daftar",
                   style: TextStyle(fontSize: 16, color: Colors.white),
                 ),
               ),
-            SizedBox(height: 20),
+              SizedBox(height: 20),
 
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
