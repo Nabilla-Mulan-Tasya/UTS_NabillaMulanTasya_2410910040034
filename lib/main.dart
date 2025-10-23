@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:latihan_flutter/latihan/page/text_box.dart';
-import 'package:latihan_flutter/tugas/quizLayout1.dart';
+import 'package:latihan_flutter/UTS_NabillaMulan_22410910040034/UTS_login.dart';
 
 void main(List<String> args) {
   runApp(MyApp());
@@ -11,7 +10,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: Quiz1());
+    return MaterialApp(home: Login());
     //   routes: {
     //     "/": (context) => Page1(),
     //     "/Ini Halaman2": (context) => Page2(),
